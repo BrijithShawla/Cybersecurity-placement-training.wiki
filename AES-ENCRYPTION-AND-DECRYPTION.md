@@ -31,7 +31,7 @@ Now change the output text format to Base64 in secret key that used for encrypti
 
 Enter Decrypt and copy the decrypted output. 
 
-Brouse **Base64 decode online, **
+Brouse **Base64 decode obline**, 
 
 Paste the decrypted text and enter decode. 
 It will decrypt the text and give the output. 
