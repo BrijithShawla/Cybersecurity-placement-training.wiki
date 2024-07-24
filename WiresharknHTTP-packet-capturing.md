@@ -1,5 +1,5 @@
- ## Welcome to the Cybersecurity-placement-training wiki!
-**Day-1**
+ # DAY - 01
+
 ###  Wireshark HTTP Packet Capturing:
 
 Open the Wireshark using Terminal or Application:
