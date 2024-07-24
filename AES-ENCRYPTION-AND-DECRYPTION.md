@@ -1,4 +1,4 @@
-# DAY -07:
+# DAY -06:
 ###   AES Encryption and Decryption
 
 Open browser and search for AES encryption online (devglan website) 
@@ -31,7 +31,7 @@ Now change the output text format to Base64 in secret key that used for encrypti
 
 Enter Decrypt and copy the decrypted output. 
 
-Brouse **Base64 decode obline**, 
+Brouse **Base64 decode online**, 
 
 Paste the decrypted text and enter decode. 
 It will decrypt the text and give the output. 
