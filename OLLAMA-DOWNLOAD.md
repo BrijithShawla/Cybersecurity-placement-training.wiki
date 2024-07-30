@@ -1,3 +1,6 @@
+# DAY-12
+
+
  ## Open the browser and download ollama windows
 
        * After that install and setup ollama
