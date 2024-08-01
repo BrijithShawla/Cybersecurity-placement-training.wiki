@@ -14,7 +14,7 @@ Now setup the DNS server ON the DNS server > Enter url name, ip address and save
 
 open the PC0 and config the gateway and ip of DNS server.
 
-Now open the PC0 in the DNS server simaulation > After that go to Desktop and Enterthe url of website .
+Now open the PC0 in the DNS server simaulation > After that go to Desktop and Enter the url of website .
 
 
 
